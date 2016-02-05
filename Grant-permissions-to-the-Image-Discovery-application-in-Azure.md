@@ -3,6 +3,6 @@ select the **Active Directory** tab and an Office 365 tenant.
 2. Select the **Applications** tab and click the application that you want to configure.
 3. In the **permissions to other applications** section, add the **Microsoft Graph** application.
 4. For the **Microsoft Graph** application add the following permissions:
-* Send mail as user
-* Have full access to user files and files shared with user
+   * Have full access to user files and files shared with user
+   * Send mail as user
 5. Save the changes.
